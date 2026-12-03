@@ -1,9 +1,9 @@
 {
-    "name": "dmorenof/mailjet-sdk",
+    "name": "sdk-generator/mailjet-sdk",
     "description": "Unofficial PHP SDK for the Mailjet Email API v3 (contacts, lists, campaigns, templates, statistics, senders and more).",
     "type": "library",
     "license": "MIT",
-    "homepage": "https://github.com/dmorenof/mailjet-sdk",
+    "homepage": "https://github.com/sdk-generator/mailjet-sdk",
     "keywords": [
         "sdk",
         "api-client",
@@ -18,8 +18,11 @@
         }
     ],
     "require": {
-        "dmorenof/sdk-runtime": "^1.14.1",
+        "sdk-generator/sdk-runtime": "^1.15.0",
         "php": "^8.4"
+    },
+    "replace": {
+        "dmorenof/mailjet-sdk": "self.version"
     },
     "require-dev": {
         "phpunit/phpunit": "^11.5",
