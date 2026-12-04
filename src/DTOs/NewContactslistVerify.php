@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs;
 
-final class NewContactslistVerify extends \Dmorenof\SdkRuntime\DTO
+final class NewContactslistVerify extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Type of contact list verfication to run:

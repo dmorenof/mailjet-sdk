@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class OpenstatisticsQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class OpenstatisticsQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves open statistics only for the specified Campaign ID.

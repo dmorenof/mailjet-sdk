@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\PutV3;
 
-final class TemplateIdPathParams extends \Dmorenof\SdkRuntime\DTO
+final class TemplateIdPathParams extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'template_ID',

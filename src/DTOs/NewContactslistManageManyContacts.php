@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs;
 
-final class NewContactslistManageManyContacts extends \Dmorenof\SdkRuntime\DTO
+final class NewContactslistManageManyContacts extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'Action',

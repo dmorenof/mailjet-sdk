@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class ContactslistsignupQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class ContactslistsignupQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves only signup requests for a given contact ID.

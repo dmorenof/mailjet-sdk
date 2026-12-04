@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Base;
 
-class Eventcallbackurl extends \Dmorenof\SdkRuntime\DTO
+class Eventcallbackurl extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The type of event that is being tracked.

@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace MailjetSDK\Collections\V3\REST\Contactfilter\Get;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\MailjetSDK\DTOs\Output\Contactfilter> */
-final class ContactfilterDataCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\MailjetSDK\DTOs\Output\Contactfilter> */
+final class ContactfilterDataCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \MailjetSDK\DTOs\Output\Contactfilter::class;
 }

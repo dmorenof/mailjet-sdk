@@ -7,6 +7,6 @@ namespace MailjetSDK\DTOs\Base\Newsletter;
 /**
  * An ID reference to the respective AXTesting object.
  */
-final class AXTestingDTO extends \Dmorenof\SdkRuntime\DTO
+final class AXTestingDTO extends \SDKGenerator\Runtime\DTO
 {
 }

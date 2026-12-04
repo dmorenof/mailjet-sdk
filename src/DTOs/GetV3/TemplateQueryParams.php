@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class TemplateQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class TemplateQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves information only about templates, which have the respective categories assigned. You can separate multiple categories with a comma. When selecting multiple categories, use the `CategoriesSelectionMethod` to specify the relation between between the selected ones and the template's list of categories.

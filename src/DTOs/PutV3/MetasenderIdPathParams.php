@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\PutV3;
 
-final class MetasenderIdPathParams extends \Dmorenof\SdkRuntime\DTO
+final class MetasenderIdPathParams extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'metasender_ID',

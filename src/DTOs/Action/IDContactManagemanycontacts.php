@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Action;
 
-final class IDContactManagemanycontacts extends \Dmorenof\SdkRuntime\DTO
+final class IDContactManagemanycontacts extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique numeric Job ID returned after a `POST /contact/managemanycontacts` request. Use it to monitor the progress and success of the request.

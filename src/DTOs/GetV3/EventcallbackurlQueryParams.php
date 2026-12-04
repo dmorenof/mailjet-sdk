@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class EventcallbackurlQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class EventcallbackurlQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * When true, will retrieve only backup callback URLs. When false, backup callback URLs will be excluded from the response.

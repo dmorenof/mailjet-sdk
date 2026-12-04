@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Action;
 
-final class StatusCampaigndraftStatus extends \Dmorenof\SdkRuntime\DTO
+final class StatusCampaigndraftStatus extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The status of the campaign draft.

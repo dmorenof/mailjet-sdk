@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class SenderQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class SenderQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves only senders linked to this DNS ID.

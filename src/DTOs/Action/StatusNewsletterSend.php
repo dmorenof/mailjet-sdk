@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Action;
 
-final class StatusNewsletterSend extends \Dmorenof\SdkRuntime\DTO
+final class StatusNewsletterSend extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Sending status of the newsletter. Once the `POST` request is successfully processed, the newsletter will be set as `Programmed` and sent immediately afterwards.

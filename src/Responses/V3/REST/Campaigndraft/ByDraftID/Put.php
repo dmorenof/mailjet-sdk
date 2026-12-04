@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\Responses\V3\REST\Campaigndraft\ByDraftID;
 
-final class Put extends \Dmorenof\SdkRuntime\DTO
+final class Put extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates the number of objects in the `Data` array.

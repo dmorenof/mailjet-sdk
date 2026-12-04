@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs;
 
-final class ArrayCampaigndraftTestRecipients extends \Dmorenof\SdkRuntime\DTO
+final class ArrayCampaigndraftTestRecipients extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'Email',

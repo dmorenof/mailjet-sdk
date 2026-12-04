@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\GetParams\V3\REST;
 
-final class Clickstatistics extends \Dmorenof\SdkRuntime\DTO
+final class Clickstatistics extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class OpeninformationQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class OpeninformationQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves only open events linked to the specified campaign ID.

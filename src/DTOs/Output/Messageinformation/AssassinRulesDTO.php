@@ -7,6 +7,6 @@ namespace MailjetSDK\DTOs\Output\Messageinformation;
 /**
  * Matched SpamAssassin rules.
  */
-final class AssassinRulesDTO extends \Dmorenof\SdkRuntime\DTO
+final class AssassinRulesDTO extends \SDKGenerator\Runtime\DTO
 {
 }

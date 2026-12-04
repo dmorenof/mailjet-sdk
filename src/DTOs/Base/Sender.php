@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Base;
 
-class Sender extends \Dmorenof\SdkRuntime\DTO
+class Sender extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Type of emails this sender will send. This is for purely informative purposes - the values do not place any sending restrictions on the sender email or domain.

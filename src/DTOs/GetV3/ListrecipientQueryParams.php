@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class ListrecipientQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class ListrecipientQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves only list recipients with the respective active subscription status (`IsActive` value).

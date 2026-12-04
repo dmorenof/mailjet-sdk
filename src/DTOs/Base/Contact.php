@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Base;
 
-class Contact extends \Dmorenof\SdkRuntime\DTO
+class Contact extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates whether the contact is added to the exclusion list for campaigns or not. An excluded contact will not be receiving any marketing emails.

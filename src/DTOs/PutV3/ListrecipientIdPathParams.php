@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\PutV3;
 
-final class ListrecipientIdPathParams extends \Dmorenof\SdkRuntime\DTO
+final class ListrecipientIdPathParams extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'listrecipient_ID',

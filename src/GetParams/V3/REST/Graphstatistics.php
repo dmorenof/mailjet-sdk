@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\GetParams\V3\REST;
 
-final class Graphstatistics extends \Dmorenof\SdkRuntime\DTO
+final class Graphstatistics extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'Scale',

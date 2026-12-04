@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Base;
 
-class Listrecipient extends \Dmorenof\SdkRuntime\DTO
+class Listrecipient extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates whether the list recipient is unsubscribed from this List ID or not.

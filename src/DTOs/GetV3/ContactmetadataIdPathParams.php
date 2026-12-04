@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class ContactmetadataIdPathParams extends \Dmorenof\SdkRuntime\DTO
+final class ContactmetadataIdPathParams extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'contactmetadata_ID',

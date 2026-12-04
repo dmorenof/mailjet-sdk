@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class ContactslistIdVerifyIdPathParams extends \Dmorenof\SdkRuntime\DTO
+final class ContactslistIdVerifyIdPathParams extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'job_ID',

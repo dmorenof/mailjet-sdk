@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class ContactmetadataQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class ContactmetadataQueryParams extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'Namespace' => 'Namespace_',

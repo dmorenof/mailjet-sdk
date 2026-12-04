@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\NewMessageSendAPIv3Send;
 
-final class AttachmentsDTO extends \Dmorenof\SdkRuntime\DTO
+final class AttachmentsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'Content',

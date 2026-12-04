@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class CampaigndraftQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class CampaigndraftQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves only the campaign draft linked to the specified AXTesting ID.

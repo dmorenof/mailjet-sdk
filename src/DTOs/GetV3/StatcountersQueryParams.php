@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class StatcountersQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class StatcountersQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Defines the timescale of aggregation for your statistics.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class ListrecipientstatisticsQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class ListrecipientstatisticsQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * When true, will retrieve statistics only for list recipients that have blocked messages. When false, contacts with blocked messages will be excluded from the response.

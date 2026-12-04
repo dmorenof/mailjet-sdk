@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class Messagehistory extends \Dmorenof\SdkRuntime\DTO
+final class Messagehistory extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A comment providing additional details in case of issues with the message delivery.

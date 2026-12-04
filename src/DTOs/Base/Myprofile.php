@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Base;
 
-class Myprofile extends \Dmorenof\SdkRuntime\DTO
+class Myprofile extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The "City" part of your organization's address.

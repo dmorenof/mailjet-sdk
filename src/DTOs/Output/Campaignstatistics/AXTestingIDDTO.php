@@ -7,6 +7,6 @@ namespace MailjetSDK\DTOs\Output\Campaignstatistics;
 /**
  * Unique numeric ID of the AX Testing object this campaign is linked to.
  */
-final class AXTestingIDDTO extends \Dmorenof\SdkRuntime\DTO
+final class AXTestingIDDTO extends \SDKGenerator\Runtime\DTO
 {
 }

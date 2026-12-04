@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Base;
 
-class Apikey extends \Dmorenof\SdkRuntime\DTO
+class Apikey extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Access Control List. Indicates permissions attached to a resource.

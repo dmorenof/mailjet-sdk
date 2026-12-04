@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Base;
 
-class User extends \Dmorenof\SdkRuntime\DTO
+class User extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Access Control List. Indicates permissions attached to a resource.

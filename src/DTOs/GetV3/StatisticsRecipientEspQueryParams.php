@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class StatisticsRecipientEspQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class StatisticsRecipientEspQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves statistics only for the specified campaign ID.

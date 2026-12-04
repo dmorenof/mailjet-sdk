@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class UserQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class UserQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Only retrieve user resources for which IsActivated equals the specified value.

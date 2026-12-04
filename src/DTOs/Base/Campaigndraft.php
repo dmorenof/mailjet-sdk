@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Base;
 
-class Campaigndraft extends \Dmorenof\SdkRuntime\DTO
+class Campaigndraft extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Fraction of an AB Testing campaign as a percentage of the total emails. Zero indicates the remainder.

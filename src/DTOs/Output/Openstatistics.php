@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class Openstatistics extends \Dmorenof\SdkRuntime\DTO
+final class Openstatistics extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Number of opened messages.

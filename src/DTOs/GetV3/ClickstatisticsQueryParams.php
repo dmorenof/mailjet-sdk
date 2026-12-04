@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class ClickstatisticsQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class ClickstatisticsQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves only click events linked to the specified campaign ID.

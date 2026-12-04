@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\NewSendAPIv31Send\MessagesItem;
 
-final class InlinedAttachmentsDTO extends \Dmorenof\SdkRuntime\DTO
+final class InlinedAttachmentsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'Base64Content',

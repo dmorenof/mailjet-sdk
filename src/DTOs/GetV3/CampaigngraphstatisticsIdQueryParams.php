@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class CampaigngraphstatisticsIdQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class CampaigngraphstatisticsIdQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * When true, will retrieve the number of clicked messages in `ClickedCount`. Otherwise the click count is not calculated and a `-1` value is returned instead.

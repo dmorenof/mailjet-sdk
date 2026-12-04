@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class CampaignoverviewQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class CampaignoverviewQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * When true, will retrieve all campaigns, drafts and AB Testing objects that are not deleted (`IsDeleted`!=`0`). When false, both deleted and non-deleted ones will be retrieved.

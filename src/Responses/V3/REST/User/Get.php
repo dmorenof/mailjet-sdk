@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\Responses\V3\REST\User;
 
-final class Get extends \Dmorenof\SdkRuntime\DTO
+final class Get extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates the number of objects in the `Data` array.

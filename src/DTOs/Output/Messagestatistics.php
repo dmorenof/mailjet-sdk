@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class Messagestatistics extends \Dmorenof\SdkRuntime\DTO
+final class Messagestatistics extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Average delay (in seconds) between the first open and first click event for a message.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Base;
 
-class ContactGetcontactslists extends \Dmorenof\SdkRuntime\DTO
+class ContactGetcontactslists extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Legacy Property - Inidcates whether the subscription for this contact is active or not. Please use `IsUnsub` instead.

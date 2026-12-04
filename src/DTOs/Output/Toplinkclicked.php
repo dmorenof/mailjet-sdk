@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class Toplinkclicked extends \Dmorenof\SdkRuntime\DTO
+final class Toplinkclicked extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Number of unique (deduplicated) clicks for this link. When `ActualClicks=true`, will return the total number of clicks instead.

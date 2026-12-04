@@ -7,7 +7,7 @@ namespace MailjetSDK\DTOs\NewSendAPIv31Send\MessagesItem;
 /**
  * An object containing the email address and name of the recipient, to whom a carbon copy with the error message is sent to in case of sending issues. Can only be used when `TemplateLanguage=true`. Equivalent to using the `X-MJ-TemplateErrorReporting` header through SMTP.
  */
-final class ErrorReportingDTO extends \Dmorenof\SdkRuntime\DTO
+final class ErrorReportingDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'Email',

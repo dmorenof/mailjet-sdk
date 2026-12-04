@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class ContactdataQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class ContactdataQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves a list of contact property values only for the contacts, which received emails from this Campaign ID.

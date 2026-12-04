@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class SenderValidate extends \Dmorenof\SdkRuntime\DTO
+final class SenderValidate extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A JSON array containing the error message in case of a failed File or DNS validation.

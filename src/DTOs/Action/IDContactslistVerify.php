@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Action;
 
-final class IDContactslistVerify extends \Dmorenof\SdkRuntime\DTO
+final class IDContactslistVerify extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Job ID assigned to a `POST /contactslist/{list_id}/verify` request. Use it to monitor the progress and success of the request.

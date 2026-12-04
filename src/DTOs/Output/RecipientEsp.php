@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class RecipientEsp extends \Dmorenof\SdkRuntime\DTO
+final class RecipientEsp extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Total number of messages, which Mailjet attempted to send to the given recipient ESP. Blocked messages are not included in this count.

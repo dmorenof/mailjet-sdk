@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class NewsletterSchedule extends \Dmorenof\SdkRuntime\DTO
+final class NewsletterSchedule extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The timestamp, when the newsletter draft will be sent out. When the newsletter is scheduled for immediate sending, an empty value will be returned.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class DnsQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class DnsQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * When true, will retrieve only DNS records, where a validation check was initiated and is in progress. When false, DNS records where a check is in progress will be excluded from the response.

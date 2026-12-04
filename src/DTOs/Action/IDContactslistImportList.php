@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Action;
 
-final class IDContactslistImportList extends \Dmorenof\SdkRuntime\DTO
+final class IDContactslistImportList extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Job ID assigned to a `POST /contactslist/{list_id}/importlist` request. Use it to monitor the progress and success of the request.

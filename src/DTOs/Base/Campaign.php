@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Base;
 
-class Campaign extends \Dmorenof\SdkRuntime\DTO
+class Campaign extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates whether this campaign is deleted or not.

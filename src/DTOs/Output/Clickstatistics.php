@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class Clickstatistics extends \Dmorenof\SdkRuntime\DTO
+final class Clickstatistics extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Timestamp indicating when the click event occurred.

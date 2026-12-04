@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Base;
 
-class ContactslistManageContact extends \Dmorenof\SdkRuntime\DTO
+class ContactslistManageContact extends \SDKGenerator\Runtime\DTO
 {
     /**
      * User-defined name for the contact.

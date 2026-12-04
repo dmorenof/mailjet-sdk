@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class Message extends \Dmorenof\SdkRuntime\DTO
+final class Message extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Timestamp indicating when the message arrived in the recipient's mailbox.
