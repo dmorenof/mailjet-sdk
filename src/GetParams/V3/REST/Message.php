@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\GetParams\V3\REST;
 
-final class Message extends \Dmorenof\SdkRuntime\DTO
+final class Message extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

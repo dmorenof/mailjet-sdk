@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class ContactslistManageManyContacts extends \Dmorenof\SdkRuntime\DTO
+final class ContactslistManageManyContacts extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A JSON array, containing information about the contact list and the actions performed for it.

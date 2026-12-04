@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class GraphstatisticsQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class GraphstatisticsQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves stats evolution only for the specified Campaign ID.

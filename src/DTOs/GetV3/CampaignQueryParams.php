@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class CampaignQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class CampaignQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves only the campaign details for the specified Campaign ID.

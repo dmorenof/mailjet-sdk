@@ -7,7 +7,7 @@ namespace MailjetSDK\DTOs\Base\TemplateDetailcontent;
 /**
  * List of default headers as `{header_name}:{header_value}` pairs.
  */
-final class HeadersDTO extends \Dmorenof\SdkRuntime\DTO
+final class HeadersDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'Reply-to' => 'ReplyTo',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class BouncestatisticsQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class BouncestatisticsQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves only bounce events linked to the specified campaign ID.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class Liststatistics extends \Dmorenof\SdkRuntime\DTO
+final class Liststatistics extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Deprecated - Number of active list members.

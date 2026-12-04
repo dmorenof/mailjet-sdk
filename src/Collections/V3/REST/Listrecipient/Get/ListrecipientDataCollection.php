@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace MailjetSDK\Collections\V3\REST\Listrecipient\Get;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\MailjetSDK\DTOs\Output\Listrecipient> */
-final class ListrecipientDataCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\MailjetSDK\DTOs\Output\Listrecipient> */
+final class ListrecipientDataCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \MailjetSDK\DTOs\Output\Listrecipient::class;
 }

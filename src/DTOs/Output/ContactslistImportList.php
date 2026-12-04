@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class ContactslistImportList extends \Dmorenof\SdkRuntime\DTO
+final class ContactslistImportList extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Action performed on the destination list:

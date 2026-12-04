@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class MetasenderQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class MetasenderQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves only metasender objects linked to this DNS ID.

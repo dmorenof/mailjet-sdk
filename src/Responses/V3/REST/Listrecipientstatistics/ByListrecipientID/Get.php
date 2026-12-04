@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\Responses\V3\REST\Listrecipientstatistics\ByListrecipientID;
 
-final class Get extends \Dmorenof\SdkRuntime\DTO
+final class Get extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates the number of objects in the `Data` array.
@@ -25,7 +25,7 @@ final class Get extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'Count' => is_int($value) ? $this->Count = $value : parent::assignMember($name, $value),
-            'Data' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->Data = new \MailjetSDK\Collections\V3\REST\Listrecipientstatistics\Get\ListrecipientstatisticsDataCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MailjetSDK\DTOs\Output\Listrecipientstatistics::class)) : parent::assignMember($name, $value),
+            'Data' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->Data = new \MailjetSDK\Collections\V3\REST\Listrecipientstatistics\Get\ListrecipientstatisticsDataCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MailjetSDK\DTOs\Output\Listrecipientstatistics::class)) : parent::assignMember($name, $value),
             'Total' => is_int($value) ? $this->Total = $value : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };

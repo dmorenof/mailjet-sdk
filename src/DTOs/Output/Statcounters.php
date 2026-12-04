@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class Statcounters extends \Dmorenof\SdkRuntime\DTO
+final class Statcounters extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique numeric ID for this API Key.

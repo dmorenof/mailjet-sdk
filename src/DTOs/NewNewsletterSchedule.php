@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs;
 
-final class NewNewsletterSchedule extends \Dmorenof\SdkRuntime\DTO
+final class NewNewsletterSchedule extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'Date',

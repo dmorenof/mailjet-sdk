@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class MyprofileQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class MyprofileQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Limit the response to a select number of returned objects.

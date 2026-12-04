@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Base;
 
-class Template extends \Dmorenof\SdkRuntime\DTO
+class Template extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The name of the template author.

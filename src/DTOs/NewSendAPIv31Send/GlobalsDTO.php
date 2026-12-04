@@ -18,6 +18,6 @@ namespace MailjetSDK\DTOs\NewSendAPIv31Send;
  * For more information and examples click [here](/docs/email-api/send-api-v31/set-global-payload-properties).
  *
  */
-final class GlobalsDTO extends \Dmorenof\SdkRuntime\DTO
+final class GlobalsDTO extends \SDKGenerator\Runtime\DTO
 {
 }

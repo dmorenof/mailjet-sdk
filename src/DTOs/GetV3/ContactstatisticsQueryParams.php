@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class ContactstatisticsQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class ContactstatisticsQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * When true, will retrieve statistics only for contacts that have at least one blocked message. When false, contacts with blocked messages will be excluded from the response.

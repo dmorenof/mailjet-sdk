@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class SendAPIv3Send extends \Dmorenof\SdkRuntime\DTO
+final class SendAPIv3Send extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The email address for the recipient of this message.

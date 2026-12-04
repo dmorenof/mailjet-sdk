@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Base;
 
-class CampaigndraftDetailcontent extends \Dmorenof\SdkRuntime\DTO
+class CampaigndraftDetailcontent extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'Html-part' => 'HtmlPart',

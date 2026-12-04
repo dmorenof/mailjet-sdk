@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs;
 
-final class ArrayContactdataData extends \Dmorenof\SdkRuntime\DTO
+final class ArrayContactdataData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The name of the contact property.

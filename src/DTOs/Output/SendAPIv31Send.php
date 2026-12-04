@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class SendAPIv31Send extends \Dmorenof\SdkRuntime\DTO
+final class SendAPIv31Send extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A JSON array containing information about the messages sent to recipients in Bcc.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\DeleteV3;
 
-final class NewsletterIdSchedulePathParams extends \Dmorenof\SdkRuntime\DTO
+final class NewsletterIdSchedulePathParams extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'newsletter_ID',

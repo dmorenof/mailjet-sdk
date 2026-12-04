@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class ContactslistVerifyData extends \Dmorenof\SdkRuntime\DTO
+final class ContactslistVerifyData extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The api key id associated with the verification request job.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Base;
 
-class Contactslist extends \Dmorenof\SdkRuntime\DTO
+class Contactslist extends \SDKGenerator\Runtime\DTO
 {
     /**
      * When true, the contact list will be marked as `Deleted`. Deleted lists can later be reinstated by updating this value to `False`.

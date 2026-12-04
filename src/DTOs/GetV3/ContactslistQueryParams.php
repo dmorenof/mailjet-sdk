@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class ContactslistQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class ContactslistQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves only the contact list with the specified unique address created by Mailjet. This address which can be used only via Mailjet's SMTP server to reach all contacts in it. It is displayed in the `Address` property of the list. The full email will be `{Address}&#64;lists.mailjet.com`.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Base;
 
-class Metasender extends \Dmorenof\SdkRuntime\DTO
+class Metasender extends \SDKGenerator\Runtime\DTO
 {
     /**
      * User-provided readable description of the domain.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Update;
 
-final class Contactmetadata extends \Dmorenof\SdkRuntime\DTO
+final class Contactmetadata extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates the type of data accepted for this contact property:

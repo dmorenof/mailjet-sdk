@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\DeleteV3;
 
-final class ContactfilterIdPathParams extends \Dmorenof\SdkRuntime\DTO
+final class ContactfilterIdPathParams extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'contactfilter_ID',

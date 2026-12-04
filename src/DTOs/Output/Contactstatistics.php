@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class Contactstatistics extends \Dmorenof\SdkRuntime\DTO
+final class Contactstatistics extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Number of blocked messages.

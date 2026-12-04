@@ -16,6 +16,6 @@ namespace MailjetSDK\DTOs\Output\Apikey;
  * Default value: `Normal`
  *
  */
-final class RunlevelDTO extends \Dmorenof\SdkRuntime\DTO
+final class RunlevelDTO extends \SDKGenerator\Runtime\DTO
 {
 }

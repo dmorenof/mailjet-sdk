@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class EventcallbackurlIdPathParams extends \Dmorenof\SdkRuntime\DTO
+final class EventcallbackurlIdPathParams extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'url_ID',

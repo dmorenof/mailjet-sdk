@@ -14,7 +14,7 @@ namespace MailjetSDK\DTOs\NewSendAPIv31Send\MessagesItem;
  * > Note: If the `From` domain has a DMARC policy in effect (e.g. Yahoo, AOL), the message will not be delivered. Instead, it will either bounce or be considered as Spam.
  *
  */
-final class FromDTO extends \Dmorenof\SdkRuntime\DTO
+final class FromDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'Email',

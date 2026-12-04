@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class MessageinformationQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class MessageinformationQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves information only about messages that are part of this campaign.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class Dns extends \Dmorenof\SdkRuntime\DTO
+final class Dns extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Name of the DNS DKIM record to insert for this domain.

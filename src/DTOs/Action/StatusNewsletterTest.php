@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Action;
 
-final class StatusNewsletterTest extends \Dmorenof\SdkRuntime\DTO
+final class StatusNewsletterTest extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The status of the newsletter. The status is not affected by the test:

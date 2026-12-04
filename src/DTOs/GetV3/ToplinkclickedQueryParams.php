@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class ToplinkclickedQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class ToplinkclickedQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * When true, will retrieve statistics for the total number of click events. When false, will retrieve a count of unique (deduplicated) clicks.

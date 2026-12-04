@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\NewMessageSendAPIv3Send;
 
-final class RecipientsDTO extends \Dmorenof\SdkRuntime\DTO
+final class RecipientsDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'Email',

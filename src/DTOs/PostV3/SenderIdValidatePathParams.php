@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\PostV3;
 
-final class SenderIdValidatePathParams extends \Dmorenof\SdkRuntime\DTO
+final class SenderIdValidatePathParams extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'sender_ID',

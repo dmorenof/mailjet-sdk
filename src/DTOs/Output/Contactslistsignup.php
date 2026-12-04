@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class Contactslistsignup extends \Dmorenof\SdkRuntime\DTO
+final class Contactslistsignup extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unix timestamp indicating when the contact completed the subscription confirmation.

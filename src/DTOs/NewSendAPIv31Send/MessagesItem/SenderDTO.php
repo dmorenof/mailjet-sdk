@@ -12,7 +12,7 @@ namespace MailjetSDK\DTOs\NewSendAPIv31Send\MessagesItem;
  * > Note: This option is disabled by default and is no longer available for new setups. Existing Default Sender configurations continue to work, but Mailjet no longer enables this functionality on new requests.
  *
  */
-final class SenderDTO extends \Dmorenof\SdkRuntime\DTO
+final class SenderDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'Email',

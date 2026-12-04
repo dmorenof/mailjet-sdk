@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\PostV3;
 
-final class DnsIdCheckPathParams extends \Dmorenof\SdkRuntime\DTO
+final class DnsIdCheckPathParams extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'dns_ID',

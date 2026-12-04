@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class MessageQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class MessageQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves only messages sent as part of the specified Campaign ID.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\GetParams\V3\REST\Campaigngraphstatistics;
 
-final class ByCampaignID extends \Dmorenof\SdkRuntime\DTO
+final class ByCampaignID extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

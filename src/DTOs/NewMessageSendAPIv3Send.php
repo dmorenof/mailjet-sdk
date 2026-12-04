@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs;
 
-final class NewMessageSendAPIv3Send extends \Dmorenof\SdkRuntime\DTO
+final class NewMessageSendAPIv3Send extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'Html-part' => 'HtmlPart',

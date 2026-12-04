@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class ApikeyQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class ApikeyQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves the selected API Key.

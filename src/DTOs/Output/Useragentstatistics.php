@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class Useragentstatistics extends \Dmorenof\SdkRuntime\DTO
+final class Useragentstatistics extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Number of clicks using this browser / email client.

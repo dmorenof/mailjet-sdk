@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class DomainstatisticsQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class DomainstatisticsQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves recipient domain statistics only for the specified Campaign ID.

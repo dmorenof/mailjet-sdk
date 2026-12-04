@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class LinkClick extends \Dmorenof\SdkRuntime\DTO
+final class LinkClick extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Total number of click events for this link.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class Listrecipientstatistics extends \Dmorenof\SdkRuntime\DTO
+final class Listrecipientstatistics extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Number of blocked messages.
@@ -81,7 +81,7 @@ final class Listrecipientstatistics extends \Dmorenof\SdkRuntime\DTO
             'BlockedCount' => is_int($value) ? $this->BlockedCount = $value : parent::assignMember($name, $value),
             'BouncedCount' => is_int($value) ? $this->BouncedCount = $value : parent::assignMember($name, $value),
             'ClickedCount' => is_int($value) ? $this->ClickedCount = $value : parent::assignMember($name, $value),
-            'Data' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->Data = new \MailjetSDK\Collections\Output\Listrecipientstatistics\DataCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \MailjetSDK\DTOs\ArrayListrecipientstatisticsData::class)) : parent::assignMember($name, $value),
+            'Data' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->Data = new \MailjetSDK\Collections\Output\Listrecipientstatistics\DataCollection(\SDKGenerator\Runtime\Hydrator::models($value, \MailjetSDK\DTOs\ArrayListrecipientstatisticsData::class)) : parent::assignMember($name, $value),
             'DeferredCount' => is_int($value) ? $this->DeferredCount = $value : parent::assignMember($name, $value),
             'DeliveredCount' => is_int($value) ? $this->DeliveredCount = $value : parent::assignMember($name, $value),
             'HardbouncedCount' => is_int($value) ? $this->HardbouncedCount = $value : parent::assignMember($name, $value),

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Update;
 
-final class NewsletterSchedule extends \Dmorenof\SdkRuntime\DTO
+final class NewsletterSchedule extends \SDKGenerator\Runtime\DTO
 {
     /**
      * The timestamp, when the newsletter will be sent out. Use `Now` to send immediately.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Update;
 
-final class Parseroute extends \Dmorenof\SdkRuntime\DTO
+final class Parseroute extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique numeric API Key ID to whom this object belongs.

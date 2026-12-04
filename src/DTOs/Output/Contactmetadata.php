@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class Contactmetadata extends \Dmorenof\SdkRuntime\DTO
+final class Contactmetadata extends \SDKGenerator\Runtime\DTO
 {
     protected const array PROPERTY_MAP = [
         'NameSpace' => 'NameSpace_',

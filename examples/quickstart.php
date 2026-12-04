@@ -7,7 +7,7 @@ require __DIR__ . '/../vendor/autoload.php';
 use MailjetSDK\Configuration;
 use MailjetSDK\MailjetAPISDK;
 use MailjetSDK\V3\REST\Apikey;
-use Dmorenof\SdkRuntime\Security\SecurityCredentials;
+use SDKGenerator\Runtime\Security\SecurityCredentials;
 
 $configuration = new Configuration();
 $configuration->securityCredentials = new SecurityCredentials([

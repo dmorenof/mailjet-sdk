@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class NewsletterQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class NewsletterQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves only the newsletters linked to the specified AXTesting ID.

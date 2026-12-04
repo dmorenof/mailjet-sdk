@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output\SendAPIv31Send;
 
-final class ToDTO extends \Dmorenof\SdkRuntime\DTO
+final class ToDTO extends \SDKGenerator\Runtime\DTO
 {
     protected const array READ_ONLY_FIELDS = [
         'Email',

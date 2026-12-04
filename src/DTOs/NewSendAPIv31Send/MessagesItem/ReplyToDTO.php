@@ -7,7 +7,7 @@ namespace MailjetSDK\DTOs\NewSendAPIv31Send\MessagesItem;
 /**
  * An object containing the email address and name (optional), to which replies to this message will go.
  */
-final class ReplyToDTO extends \Dmorenof\SdkRuntime\DTO
+final class ReplyToDTO extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'Email',

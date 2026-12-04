@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class Bouncestatistics extends \Dmorenof\SdkRuntime\DTO
+final class Bouncestatistics extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Timestamp indicating when the bounce event occurred.

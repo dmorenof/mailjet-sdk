@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class DnsCheck extends \Dmorenof\SdkRuntime\DTO
+final class DnsCheck extends \SDKGenerator\Runtime\DTO
 {
     /**
      * DKIM configuration errors found for this domain.

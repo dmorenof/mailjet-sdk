@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Action;
 
-final class StatusCampaigndraftSend extends \Dmorenof\SdkRuntime\DTO
+final class StatusCampaigndraftSend extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Sending status of the campaign draft. Once the `POST` request is successfully processed, the draft will be set as `Programmed` and sent immediately afterwards.

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\PathParams\V3\REST\Contactslist\ByListID\Verify;
 
-final class ByJobID extends \Dmorenof\SdkRuntime\DTO
+final class ByJobID extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'job_ID',

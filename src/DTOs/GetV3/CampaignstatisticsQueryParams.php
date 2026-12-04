@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\GetV3;
 
-final class CampaignstatisticsQueryParams extends \Dmorenof\SdkRuntime\DTO
+final class CampaignstatisticsQueryParams extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Retrieves statistics only for the campaigns with the specified AX Testing ID.

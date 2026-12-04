@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Base;
 
-class Newsletter extends \Dmorenof\SdkRuntime\DTO
+class Newsletter extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Fraction of an AB Testing newsletter as a percentage of the total emails. Zero indicates the remainder.

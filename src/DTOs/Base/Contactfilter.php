@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Base;
 
-class Contactfilter extends \Dmorenof\SdkRuntime\DTO
+class Contactfilter extends \SDKGenerator\Runtime\DTO
 {
     /**
      * A description of the segment you can add for convenience, or to easier understand its functionality.

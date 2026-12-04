@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class Messageinformation extends \Dmorenof\SdkRuntime\DTO
+final class Messageinformation extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Unique numeric ID of the campaign this message is part of.

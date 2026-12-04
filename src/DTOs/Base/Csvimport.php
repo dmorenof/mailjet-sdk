@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Base;
 
-class Csvimport extends \Dmorenof\SdkRuntime\DTO
+class Csvimport extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Maximum number of errors allowed during the processing of the contacts, before the import job is aborted.

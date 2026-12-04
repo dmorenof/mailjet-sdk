@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace MailjetSDK\DTOs\Output;
 
-final class Campaignoverview extends \Dmorenof\SdkRuntime\DTO
+final class Campaignoverview extends \SDKGenerator\Runtime\DTO
 {
     /**
      * Indicates the number of clicked messages for this object.
